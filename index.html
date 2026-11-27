@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh Singh — MERN Stack Developer & Problem Solver</title>
+  <meta
+    name="description"
+    content="Portfolio of Harsh Singh — 3rd-year B.Tech CSDS student at GL Bajaj, MERN Stack Developer, and Java DSA problem solver (LeetCode & CodeChef)."
+  />
+
+  <!-- Google Fonts: Instrument Serif + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar & custom pointer -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Harsh Singh Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Harsh Singh</span>
+        <span class="brand-tag">CSDS '27</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#story-proof">Proof &amp; DSA</a>
+        <a href="#story-projects">Projects</a>
+        <a href="#story-vision">Vision</a>
+        <a href="#story-contact">Contact</a>
+      </nav>
+
+      <div class="nav-socials" aria-label="Developer profiles">
+        <a href="https://github.com/SINGHHARSH2004" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.73.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a href="https://leetcode.com/u/SINGH_HARSH-2004/" target="_blank" rel="noopener noreferrer" title="LeetCode" aria-label="LeetCode profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.48 2.25a1 1 0 0 1 1.41 0l1.06 1.06a1 1 0 0 1 0 1.42L9.41 11.27a2.5 2.5 0 0 0 0 3.54l4.12 4.12a2.5 2.5 0 0 0 3.54 0l1.97-1.97a1 1 0 1 1 1.41 1.41l-1.97 1.97a4.5 4.5 0 0 1-6.36 0l-4.12-4.12a4.5 4.5 0 0 1 0-6.36l6.54-6.55a1 1 0 0 1 0-1.06zM12 12a1 1 0 0 1 1-1h7a1 1 0 1 1 0 2h-7a1 1 0 0 1-1-1z"/></svg>
+        </a>
+        <a href="https://www.codechef.com/users/glbitm_605" target="_blank" rel="noopener noreferrer" title="CodeChef" aria-label="CodeChef profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7v3.2c0 .6-.2 1.2-.6 1.7l-.9 1.1A1.5 1.5 0 0 0 4.6 17.5h14.8a1.5 1.5 0 0 0 1.1-2.5l-.9-1.1c-.4-.5-.6-1.1-.6-1.7V9a7 7 0 0 0-7-7zm-3 17.5a3 3 0 0 0 6 0H9z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/harsh-singh-a50070323/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5A2.48 2.48 0 0 0 2.5 6a2.48 2.48 0 0 0 2.48 2.5A2.49 2.49 0 0 0 7.46 6a2.49 2.49 0 0 0-2.48-2.5zM3 9.75h3.96V21H3V9.75zm7.29 0h3.8v1.54h.05c.53-1 1.82-2.05 3.75-2.05 4.01 0 4.75 2.64 4.75 6.07V21h-3.96v-5.04c0-1.2-.02-2.75-1.67-2.75-1.68 0-1.94 1.31-1.94 2.66V21h-3.96V9.75z"/></svg>
+        </a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#story-proof">02 / Proof &amp; DSA</a>
+      <a href="#story-projects">03 / Projects</a>
+      <a href="#story-vision">04 / Long-Term Vision</a>
+      <a href="#story-contact">05 / Connect</a>
+      <div class="mobile-drawer-links">
+        <a href="https://github.com/SINGHHARSH2004" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://leetcode.com/u/SINGH_HARSH-2004/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+        <a href="https://www.codechef.com/users/glbitm_605" target="_blank" rel="noopener noreferrer">CodeChef ↗</a>
+        <a href="https://www.linkedin.com/in/harsh-singh-a50070323/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         CHAPTER 01: OPENING CHAPTER (HERO + PORTRAIT)
+         ========================================================= -->
+    <section class="hero section" id="story-hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill hero-reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>B.TECH CSDS · 3RD YEAR · OPEN TO SWE &amp; MERN INTERNSHIPS</span>
+          </div>
+
+          <p class="chapter-tag hero-reveal">[01] // THE BUILDER IN PROGRESS</p>
+
+          <h1 class="hero-title hero-reveal">
+            Building products today, growing into an engineer who can
+            <span class="serif-accent">design, scale, and own</span> real systems.
+          </h1>
+
+          <p class="hero-subtitle hero-reveal">
+            I'm <strong>Harsh Singh</strong>—a third-year Computer Science &amp; Data Science student at
+            <strong>GL Bajaj Institute of Technology &amp; Management</strong>. I pair full-stack
+            <strong>MERN</strong> development with daily <strong>DSA practice in Java</strong>, focusing on
+            consistency, clean fundamentals, and shipping practical software.
+          </p>
+
+          <div class="hero-actions hero-reveal">
+            <a href="#story-projects" class="btn btn-primary" data-magnetic>Explore Selected Work</a>
+            <a href="#story-proof" class="btn btn-ghost" data-magnetic>See Coding Proof</a>
+          </div>
+
+          <div class="hero-profile-bar hero-reveal">
+            <span class="mono-label">PUBLIC PROFILES //</span>
+            <div class="profile-links">
+              <a href="https://github.com/SINGHHARSH2004" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://leetcode.com/u/SINGH_HARSH-2004/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+              <a href="https://www.codechef.com/users/glbitm_605" target="_blank" rel="noopener noreferrer">CodeChef ↗</a>
+              <a href="https://www.linkedin.com/in/harsh-singh-a50070323/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual hero-reveal">
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <figure class="portrait-frame">
+            <img
+              src="./assets/harsh-hero.jpg"
+              alt="Portrait of Harsh Singh"
+              class="portrait-img"
+            />
+            <div class="portrait-fade" aria-hidden="true"></div>
+            <figcaption class="portrait-caption">
+              <span class="caption-name">Harsh Singh</span>
+              <span class="caption-meta">India · MERN Stack &amp; Java DSA</span>
+            </figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Kinetic Marquee Ribbon (GSAP Infinite Loop) -->
+    <section class="marquee-band" aria-label="Core engineering highlights">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span class="marquee-item">MERN STACK</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span class="marquee-item">JAVA DSA</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span class="marquee-item">314 LEETCODE SOLVED</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span class="marquee-item">1620 CODECHEF DSA</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span class="marquee-item">28 GITHUB REPOS</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span class="marquee-item">GL BAJAJ CSDS '27</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">MERN STACK</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">JAVA DSA</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">314 LEETCODE SOLVED</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">1620 CODECHEF DSA</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">28 GITHUB REPOS</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">GL BAJAJ CSDS '27</span>
+          <span class="marquee-sep">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 02: PROOF OF CONSISTENCY (LEETCODE, CODECHEF, ACHIEVEMENTS)
+         ========================================================= -->
+    <section class="section" id="story-proof">
+      <div class="container">
+        <div class="section-head reveal-block">
+          <p class="chapter-tag">[02] // PROOF OF CONSISTENCY</p>
+          <h2 class="section-title">
+            Problem-solving as a <span class="serif-accent">daily habit</span>, not a line on a resume.
+          </h2>
+          <p class="section-lead">
+            Before claiming engineering maturity, my public profiles show the daily effort behind my fundamentals:
+            complexity analysis, pattern recognition, and steady iteration in Java and JavaScript.
+          </p>
+        </div>
+
+        <div class="proof-grid">
+          <!-- LeetCode Card -->
+          <article class="card proof-card reveal-card">
+            <div class="proof-top">
+              <div>
+                <span class="mono-badge badge-story">JAVA DSA</span>
+                <h3>LeetCode</h3>
+              </div>
+              <a
+                href="https://leetcode.com/u/SINGH_HARSH-2004/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-ext-link"
+              >
+                @SINGH_HARSH-2004 ↗
+              </a>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-block">
+                <span class="metric-value accent-story" data-count="314">314</span>
+                <span class="metric-label">Problems Solved</span>
+              </div>
+              <div class="metric-block">
+                <span class="metric-value">2026</span>
+                <span class="metric-label">100 &amp; 50 Days Badges</span>
+              </div>
+            </div>
+
+            <p class="proof-note">
+              Focused on time/space complexity and core logical reasoning across interviews and timed practice.
+            </p>
+
+            <div class="pill-list">
+              <span>Arrays</span>
+              <span>Strings</span>
+              <span>Two Pointers</span>
+              <span>BFS &amp; DFS</span>
+              <span>Hash Tables</span>
+              <span>Dynamic Programming</span>
+            </div>
+          </article>
+
+          <!-- CodeChef Card -->
+          <article class="card proof-card reveal-card">
+            <div class="proof-top">
+              <div>
+                <span class="mono-badge badge-tech">COMPETITIVE PROGRAMMING</span>
+                <h3>CodeChef</h3>
+              </div>
+              <a
+                href="https://www.codechef.com/users/glbitm_605"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-ext-link"
+              >
+                @glbitm_605 ↗
+              </a>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-block">
+                <span class="metric-value accent-tech" data-count="1620">1620</span>
+                <span class="metric-label">DSA Rating</span>
+              </div>
+              <div class="metric-block">
+                <span class="metric-value" data-count="215">215</span>
+                <span class="metric-label">Problems Solved</span>
+              </div>
+              <div class="metric-block">
+                <span class="metric-value" data-count="1286">1286</span>
+                <span class="metric-label">Contest (4 Contests)</span>
+              </div>
+            </div>
+
+            <p class="proof-note">
+              Testing speed and edge-case precision under contest constraints alongside regular algorithmic practice.
+            </p>
+
+            <div class="pill-list">
+              <span>Contest Problem Solving</span>
+              <span>Java</span>
+              <span>Complexity Trade-offs</span>
+            </div>
+          </article>
+
+          <!-- GitHub Card -->
+          <article class="card proof-card reveal-card">
+            <div class="proof-top">
+              <div>
+                <span class="mono-badge">PUBLIC CODEBASE</span>
+                <h3>GitHub</h3>
+              </div>
+              <a
+                href="https://github.com/SINGHHARSH2004"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-ext-link"
+              >
+                @SINGHHARSH2004 ↗
+              </a>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-block">
+                <span class="metric-value" data-count="28">28</span>
+                <span class="metric-label">Public Repositories</span>
+              </div>
+              <div class="metric-block">
+                <span class="metric-value accent-story">MERN</span>
+                <span class="metric-label">Primary Build Stack</span>
+              </div>
+            </div>
+
+            <p class="proof-note">
+              Learning by building—shipping React apps, API integrations, interactive UI experiments, and backend flows.
+            </p>
+
+            <div class="pill-list">
+              <span>React 19</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+              <span>REST APIs</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Achievements & Milestones Strip -->
+        <div class="card achievements-strip reveal-block">
+          <div class="achievements-head">
+            <span class="mono-badge badge-story">VERIFIED MILESTONES &amp; ACHIEVEMENTS</span>
+            <a
+              href="https://www.linkedin.com/in/harsh-singh-a50070323/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card-ext-link"
+            >
+              Connect on LinkedIn ↗
+            </a>
+          </div>
+
+          <div class="achievements-list">
+            <div class="achievement-item">
+              <span class="achievement-index">01</span>
+              <div>
+                <h4>LeetCode Streak Consistency (2026)</h4>
+                <p>Earned both the <strong>100 Days Badge</strong> and <strong>50 Days Badge</strong> while solving 314+ DSA problems in Java.</p>
+              </div>
+            </div>
+
+            <div class="achievement-item">
+              <span class="achievement-index">02</span>
+              <div>
+                <h4>529+ Combined Coding Problems</h4>
+                <p>Cross-platform problem-solving across LeetCode (314) and CodeChef (215) with a 1620 CodeChef DSA rating.</p>
+              </div>
+            </div>
+
+            <div class="achievement-item">
+              <span class="achievement-index">03</span>
+              <div>
+                <h4>Consistent Builder Mindset</h4>
+                <p>28 public repositories on GitHub built alongside 3rd-year B.Tech CSDS coursework at GL Bajaj.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 03: THE CRAFT (PROJECTS)
+         ========================================================= -->
+    <section class="section" id="story-projects">
+      <div class="container">
+        <div class="section-head-split reveal-block">
+          <div>
+            <p class="chapter-tag">[03] // THE CRAFT</p>
+            <h2 class="section-title">
+              Projects built to learn <span class="serif-accent">how systems connect</span>.
+            </h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="fullstack">Full-Stack</button>
+            <button class="filter-btn" type="button" data-filter="react-api">React &amp; APIs</button>
+            <button class="filter-btn" type="button" data-filter="ui-motion">UI &amp; Motion</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured Project: MentorHub -->
+          <article class="card project-card project-featured reveal-card" data-category="fullstack">
+            <div class="project-meta">
+              <span class="mono-badge badge-story">COLLABORATIVE COLLEGE SYSTEM</span>
+              <span class="project-year">MERN + Auth + Media</span>
+            </div>
+            <h3>MentorHub — College Project Lifecycle Management</h3>
+            <p class="project-story">
+              A structured workflow platform designed for college project teams—covering team formation,
+              faculty mentor selection, project proposals, approvals, milestones, and progress tracking.
+            </p>
+            <div class="project-details">
+              <div class="pill-list">
+                <span>React</span>
+                <span>Tailwind CSS</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MongoDB</span>
+                <span>JWT</span>
+                <span>Cloudinary</span>
+              </div>
+              <span class="project-note">Team academic build · Focus on end-to-end auth &amp; API workflows</span>
+            </div>
+          </article>
+
+          <!-- React Movie App -->
+          <article class="card project-card reveal-card" data-category="react-api">
+            <div class="project-meta">
+              <span class="mono-badge badge-tech">REACT 19 + TMDB API</span>
+              <a
+                href="https://github.com/SINGHHARSH2004/react-movie-app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-ext-link"
+              >
+                Repository ↗
+              </a>
+            </div>
+            <h3>React Movie App</h3>
+            <p class="project-story">
+              Movie discovery web application built with React 19 and the TMDB API, featuring live search,
+              filtering, and persistent favourites state management.
+            </p>
+            <div class="pill-list">
+              <span>React 19</span>
+              <span>JavaScript</span>
+              <span>TMDB REST API</span>
+            </div>
+          </article>
+
+          <!-- Ray-Ban Animated Landing Page -->
+          <article class="card project-card reveal-card" data-category="ui-motion">
+            <div class="project-meta">
+              <span class="mono-badge badge-story">MOTION &amp; TYPOGRAPHY</span>
+              <a
+                href="https://github.com/SINGHHARSH2004/rayban-animated-landing-page"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-ext-link"
+              >
+                Repository ↗
+              </a>
+            </div>
+            <h3>Ray-Ban Animated Landing Page</h3>
+            <p class="project-story">
+              Editorial product landing page exploring CSS keyframe choreography, embedded background video,
+              and expressive custom typography.
+            </p>
+            <div class="pill-list">
+              <span>HTML5</span>
+              <span>CSS Animations</span>
+              <span>Video Integration</span>
+              <span>Typography</span>
+            </div>
+          </article>
+
+          <!-- GitHub Profile Finder -->
+          <article class="card project-card reveal-card" data-category="react-api">
+            <div class="project-meta">
+              <span class="mono-badge badge-tech">API + AXIOS</span>
+              <a
+                href="https://github.com/SINGHHARSH2004/github-profile-finder"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-ext-link"
+              >
+                Repository ↗
+              </a>
+            </div>
+            <h3>GitHub Profile Finder</h3>
+            <p class="project-story">
+              Developer lookup utility using the GitHub REST API and Axios to fetch profile metadata,
+              follower stats, and repository insights cleanly.
+            </p>
+            <div class="pill-list">
+              <span>JavaScript</span>
+              <span>Axios</span>
+              <span>GitHub REST API</span>
+            </div>
+          </article>
+
+          <!-- Expense Tracker -->
+          <article class="card project-card reveal-card" data-category="ui-motion">
+            <div class="project-meta">
+              <span class="mono-badge">STATE &amp; LOGIC</span>
+              <a
+                href="https://github.com/SINGHHARSH2004/expense-tracker-app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-ext-link"
+              >
+                Repository ↗
+              </a>
+            </div>
+            <h3>Expense Tracker</h3>
+            <p class="project-story">
+              Clean JavaScript personal finance tracker handling income/expense entries, real-time balance
+              updates, and transaction history.
+            </p>
+            <div class="pill-list">
+              <span>JavaScript</span>
+              <span>DOM State</span>
+              <span>Responsive UI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 04: THE DIRECTION AHEAD (LONG-TERM VISION + STACK)
+         ========================================================= -->
+    <section class="section" id="story-vision">
+      <div class="container">
+        <div class="section-head reveal-block">
+          <p class="chapter-tag">[04] // THE DIRECTION AHEAD</p>
+          <h2 class="section-title">
+            Beyond writing components—becoming an engineer who can <span class="serif-accent">architect &amp; own</span>.
+          </h2>
+        </div>
+
+        <div class="vision-layout">
+          <div class="vision-story card reveal-card">
+            <div class="vision-photo-wrap">
+              <img
+                src="./assets/harsh-journey.jpg"
+                alt="Harsh Singh outdoors at dusk"
+                class="vision-photo"
+              />
+              <div class="vision-photo-overlay" aria-hidden="true"></div>
+            </div>
+
+            <div class="vision-copy">
+              <span class="mono-badge badge-story">EDUCATION &amp; MINDSET</span>
+              <h3>GL Bajaj Institute of Technology &amp; Management</h3>
+              <p class="vision-edu-meta">B.Tech · Computer Science &amp; Data Science (CSDS) · 3rd Year</p>
+              <p>
+                A strong software engineering career is bigger than memorizing frameworks. My goal is to keep
+                sharpening core problem-solving while expanding into system design, reliable databases,
+                deployment, and team engineering practices—so I can take an idea from first commit to production.
+              </p>
+            </div>
+          </div>
+
+          <div class="vision-pillars reveal-card">
+            <div class="pillar-tabs" role="tablist" aria-label="Engineering vision pillars">
+              <button class="pillar-tab is-active" type="button" data-pillar="0">01. Problem Solving</button>
+              <button class="pillar-tab" type="button" data-pillar="1">02. Full Stack Depth</button>
+              <button class="pillar-tab" type="button" data-pillar="2">03. Real Products</button>
+              <button class="pillar-tab" type="button" data-pillar="3">04. Architecture</button>
+              <button class="pillar-tab" type="button" data-pillar="4">05. Independence</button>
+              <button class="pillar-tab" type="button" data-pillar="5">06. Team Growth</button>
+            </div>
+
+            <div class="card pillar-panel" id="pillarPanel">
+              <span class="mono-badge badge-tech" id="pillarTag">ACTIVE FOCUS // DSA &amp; COMPLEXITY</span>
+              <h3 id="pillarTitle">Become a strong problem solver</h3>
+              <p id="pillarDesc">
+                Build genuine algorithmic thinking rather than relying on memorized patterns—focusing on
+                time and space complexity, edge cases, and clean code optimization in Java.
+              </p>
+              <ul class="pillar-points" id="pillarPoints">
+                <li>Arrays, Strings, Trees, Graphs &amp; Dynamic Programming</li>
+                <li>Time &amp; space complexity trade-offs under constraints</li>
+                <li>Consistent daily reasoning on LeetCode &amp; CodeChef</li>
+              </ul>
+            </div>
+
+            <!-- Current Depth vs Next Horizon -->
+            <div class="stack-split">
+              <div class="card stack-box">
+                <span class="mono-badge badge-tech">CURRENT DEPTH</span>
+                <h4>Building With Today</h4>
+                <div class="pill-list">
+                  <span>Java (DSA)</span>
+                  <span>JavaScript (ES6+)</span>
+                  <span>React.js</span>
+                  <span>Node.js</span>
+                  <span>Express.js</span>
+                  <span>MongoDB</span>
+                  <span>Tailwind CSS</span>
+                  <span>REST APIs</span>
+                  <span>Git &amp; GitHub</span>
+                </div>
+              </div>
+
+              <div class="card stack-box stack-horizon">
+                <span class="mono-badge">NEXT HORIZON</span>
+                <h4>Expanding Into</h4>
+                <div class="pill-list pill-dashed">
+                  <span>Next.js</span>
+                  <span>Spring Boot</span>
+                  <span>SQL &amp; PostgreSQL</span>
+                  <span>LLD &amp; HLD</span>
+                  <span>Docker &amp; CI/CD</span>
+                  <span>AWS / Cloud</span>
+                  <span>Testing &amp; Clean Code</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAPTER 05: CONTACT & FOOTER
+         ========================================================= -->
+    <section class="section contact-section" id="story-contact">
+      <div class="container">
+        <div class="card contact-card reveal-block">
+          <div class="contact-grid">
+            <div class="contact-copy">
+              <p class="chapter-tag">[05] // LET'S CONNECT</p>
+              <h2 class="section-title">
+                Ready to contribute, learn fast, and <span class="serif-accent">build with your team</span>.
+              </h2>
+              <p class="section-lead">
+                I am actively looking for software engineering internships, MERN stack roles, and
+                collaborative engineering environments where I can solve real problems and grow alongside
+                experienced developers.
+              </p>
+
+              <div class="contact-actions">
+                <a
+                  href="https://www.linkedin.com/in/harsh-singh-a50070323/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                  data-magnetic
+                >
+                  Message on LinkedIn ↗
+                </a>
+                <a
+                  href="https://github.com/SINGHHARSH2004"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost"
+                  data-magnetic
+                >
+                  Inspect GitHub ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-side">
+              <div class="heritage-frame">
+                <img
+                  src="./assets/harsh-heritage.jpg"
+                  alt="Harsh Singh standing in a stone colonnade"
+                  class="heritage-img"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-name">Harsh Singh</span>
+        <span class="footer-sep">·</span>
+        <span class="footer-meta">B.Tech CSDS · GL Bajaj Institute of Technology &amp; Management</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/SINGHHARSH2004" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://leetcode.com/u/SINGH_HARSH-2004/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        <a href="https://www.codechef.com/users/glbitm_605" target="_blank" rel="noopener noreferrer">CodeChef</a>
+        <a href="https://www.linkedin.com/in/harsh-singh-a50070323/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+
+      <div class="footer-time" id="istTime" aria-label="Local time in India">India · IST</div>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger (Progressive Enhancement) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./script.js" defer></script>
+</body>
+</html>
